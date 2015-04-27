@@ -1,4 +1,4 @@
-#Developer Discussion
+#Discussion
 _Discuss Cloudy Calculator development_
 
 ___
